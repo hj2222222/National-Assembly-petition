@@ -1,0 +1,9 @@
+konlpy>=0.6
+gensim>=4.3
+pyLDAvis>=3.4
+wordcloud>=1.9
+pandas>=1.5
+numpy>=1.23
+matplotlib>=3.7
+nltk>=3.8
+Pillow>=10.0
